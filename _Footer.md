@@ -1,1 +1,1 @@
-some custom footer
+some footer
